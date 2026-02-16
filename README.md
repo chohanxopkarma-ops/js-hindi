@@ -1,2 +1,2 @@
 # js-hindi
-  a code rep for javascript
+  a code repo for javascript
